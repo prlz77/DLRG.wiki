@@ -7,7 +7,7 @@ Here we will post the list of papers discussed during each session.
 * Base of most solutions [Faster R-CNN: Towards Real-Time Object Detection with Region Proposal Networks](https://arxiv.org/abs/1506.01497) [ @edgarriba ]
 
 ## Future Sessions
-### [Session 1. 19 oct 2016](https://github.com/prlz77/DDG/wiki/19_oct_2016)
+### [Session 2. 19 oct 2016](https://github.com/prlz77/DDG/wiki/19_oct_2016)
 * FAIR team (pos 6 detection, pos 4 segmentation) [A MultiPath Network for Object Detection](https://arxiv.org/abs/1604.02135) [ @gitabcworld ]
 * Slides ECCV MSRA [Slides ECCV MSRA](http://image-net.org/challenges/talks/2016/ta-fcn_coco.pdf) [ @prlz77 ]
 * [R-FCN](https://arxiv.org/abs/1605.06409)
