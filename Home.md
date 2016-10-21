@@ -6,11 +6,14 @@ Here we will post the list of papers discussed during each session.
 [MSCOCO 2016 Results](http://image-net.org/challenges/ilsvrc+coco2016), [Leaderboard](http://mscoco.org/dataset/#detections-leaderboard)
 * Base of most solutions [Faster R-CNN: Towards Real-Time Object Detection with Region Proposal Networks](https://arxiv.org/abs/1506.01497) [ @edgarriba ]
 
-## Future Sessions
 ### [Session 2. 19 oct 2016](https://github.com/prlz77/DDG/wiki/19_oct_2016)
 * FAIR team (pos 6 detection, pos 4 segmentation) [A MultiPath Network for Object Detection](https://arxiv.org/abs/1604.02135) [ @gitabcworld ]
 * Slides ECCV MSRA [Slides ECCV MSRA](http://image-net.org/challenges/talks/2016/ta-fcn_coco.pdf) [ @prlz77 ]
-* [R-FCN](https://arxiv.org/abs/1605.06409) [@prlz77]
 * Keypoints ECCV [Multi-Person Pose Estimation with Part Affinity Field](http://image-net.org/challenges/talks/2016/Multi-person%20pose%20estimation-CMU.pdf) [ @priba ]
+
+## Future Sessions
+### [Session 2. 19 oct 2016](https://github.com/prlz77/DDG/wiki/19_oct_2016)
+* [R-FCN](https://arxiv.org/abs/1605.06409) [@prlz77]
+* Object Detection [G-RMI Object Detection](http://image-net.org/challenges/talks/2016/GRMI-COCO-slidedeck.pdf) [ @priba ]
 
 
