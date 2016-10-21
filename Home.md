@@ -14,6 +14,6 @@ Here we will post the list of papers discussed during each session.
 ## Future Sessions
 ### [Session 2. 19 oct 2016](https://github.com/prlz77/DDG/wiki/19_oct_2016)
 * [R-FCN](https://arxiv.org/abs/1605.06409) [@prlz77]
-* Object Detection [G-RMI Object Detection](http://image-net.org/challenges/talks/2016/GRMI-COCO-slidedeck.pdf) [ @priba ]
+* [G-RMI Object Detection](http://image-net.org/challenges/talks/2016/GRMI-COCO-slidedeck.pdf) [ @priba ]
 
 
