@@ -11,9 +11,11 @@ Here we will post the list of papers discussed during each session.
 * Slides ECCV MSRA [Slides ECCV MSRA](http://image-net.org/challenges/talks/2016/ta-fcn_coco.pdf) [ @prlz77 ]
 * Keypoints ECCV [Multi-Person Pose Estimation with Part Affinity Field](http://image-net.org/challenges/talks/2016/Multi-person%20pose%20estimation-CMU.pdf) [ @priba ]
 
-## Future Sessions
-### [Session 2. 19 oct 2016](https://github.com/prlz77/DDG/wiki/19_oct_2016)
+### [Session 3. 24 oct 2016](https://github.com/prlz77/DDG/wiki/24_oct_2016)
 * [R-FCN](https://arxiv.org/abs/1605.06409) [@prlz77]
+
+## Future Sessions
+### [Session 4. 26 oct 2016](https://github.com/prlz77/DDG/wiki/26_oct_2016)
 * [G-RMI Object Detection](http://image-net.org/challenges/talks/2016/GRMI-COCO-slidedeck.pdf) [ @priba ]
 
 
