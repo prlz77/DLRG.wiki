@@ -14,7 +14,11 @@ Here we will post the list of papers discussed during each session.
 ### [Session 3. 24 oct 2016](https://github.com/prlz77/DDG/wiki/24_oct_2016)
 * [R-FCN](https://arxiv.org/abs/1605.06409) [@prlz77]
 
+### [Session 4. 28 oct 2016](https://github.com/prlz77/DDG/wiki/28_oct_2016)
+* [Fully Convolutional Networks for Semantic Segmentation](https://arxiv.org/abs/1605.06211) [@edgarriba]
+
 ## Future Sessions
 ### [Session 4. 26 oct 2016](https://github.com/prlz77/DDG/wiki/26_oct_2016)
 * [G-RMI Object Detection](http://image-net.org/challenges/talks/2016/GRMI-COCO-slidedeck.pdf) [ @priba ]
+* [Convolutional Neural Networks on Graphs with Fast Localized Spectral Filtering](https://arxiv.org/pdf/1606.09375v1.pdf) [@priba]
 * [Fully Convolutional Networks for Semantic Segmentation](https://arxiv.org/abs/1605.06211) [@edgarriba]
