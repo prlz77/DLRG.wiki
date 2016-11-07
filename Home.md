@@ -26,7 +26,7 @@ Here we will post the list of papers discussed during each session.
 
 ## Future Sessions
 ### [Session 7. 9 nov 2016]
-* [Paying More Attention to Attention: Improving the Performance of Convolutional Neural Networks via Attention Transfer](https://github.com/prlz77/DDG/wiki/07_nov_2016)
+* [Paying More Attention to Attention: Improving the Performance of Convolutional Neural Networks via Attention Transfer](https://github.com/prlz77/DDG/wiki/07_nov_2016) [ @edgarriba ]
 
 ## Possible Papers
 * [G-RMI Object Detection](http://image-net.org/challenges/talks/2016/GRMI-COCO-slidedeck.pdf) [ @priba ]
