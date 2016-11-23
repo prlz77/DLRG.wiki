@@ -24,9 +24,12 @@ Here we will post the list of papers discussed during each session.
 ### [Session 6. 7 nov 2016](https://github.com/prlz77/DDG/wiki/07_nov_2016)
 * [Semantic Image Segmentation with Deep Convolutional Nets and Fully conected CRFs](https://arxiv.org/pdf/1412.7062v4.pdf) [ @gitabcworld ]
 
-## Future Sessions
-### [Session 7. 9 nov 2016]
+### [Session 7. 9 nov 2016](https://github.com/prlz77/DDG/wiki/09_nov_2016)
 * [Paying More Attention to Attention: Improving the Performance of Convolutional Neural Networks via Attention Transfer](http://104.155.136.4:3000/pdf?id=Sks9_ajex) [ @edgarriba ]
+
+## Future Sessions
+### [Session 8. 23 nov 2016](https://github.com/prlz77/DDG/wiki/23_nov_2016)
+* [UNSUPERVISED REPRESENTATION LEARNING WITH DEEP CONVOLUTIONAL GENERATIVE ADVERSARIAL NETWORKS](https://arxiv.org/pdf/1511.06434v2.pdf) [ @prlz77 ]
 
 ## Possible Papers
 * [G-RMI Object Detection](http://image-net.org/challenges/talks/2016/GRMI-COCO-slidedeck.pdf) [ @priba ]
