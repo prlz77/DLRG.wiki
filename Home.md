@@ -28,7 +28,7 @@ Here we will post the list of papers discussed during each session.
 * [Paying More Attention to Attention: Improving the Performance of Convolutional Neural Networks via Attention Transfer](http://104.155.136.4:3000/pdf?id=Sks9_ajex) [ @edgarriba ]
 
 ## Future Sessions
-### [Session 8. 23 nov 2016](https://github.com/prlz77/DDG/wiki/23_nov_2016)
+### [Session 8. 25 nov 2016](https://github.com/prlz77/DDG/wiki/23_nov_2016)
 * [UNSUPERVISED REPRESENTATION LEARNING WITH DEEP CONVOLUTIONAL GENERATIVE ADVERSARIAL NETWORKS](https://arxiv.org/pdf/1511.06434v2.pdf) [ @prlz77 ]
 
 ## Possible Papers
