@@ -27,9 +27,12 @@ Here we will post the list of papers discussed during each session.
 ### [Session 7. 9 nov 2016](https://github.com/prlz77/DDG/wiki/09_nov_2016)
 * [Paying More Attention to Attention: Improving the Performance of Convolutional Neural Networks via Attention Transfer](http://104.155.136.4:3000/pdf?id=Sks9_ajex) [ @edgarriba ]
 
-## Future Sessions
-### [Session 8. 25 nov 2016](https://github.com/prlz77/DDG/wiki/23_nov_2016)
+### [Session 8. 25 nov 2016](https://github.com/prlz77/DDG/wiki/25_nov_2016)
 * [UNSUPERVISED REPRESENTATION LEARNING WITH DEEP CONVOLUTIONAL GENERATIVE ADVERSARIAL NETWORKS](https://arxiv.org/pdf/1511.06434v2.pdf) [ @prlz77 ]
+
+## Future Sessions
+### [Session 9. 27 nov 2016](https://github.com/prlz77/DDG/wiki/27_nov_2016)
+* [CliqueCNN: Deep Unsupervised Exemplar Learning](https://arxiv.org/abs/1608.08792) [ @edgarriba ]
 
 ## Possible Papers
 * [G-RMI Object Detection](http://image-net.org/challenges/talks/2016/GRMI-COCO-slidedeck.pdf) [ @priba ]
