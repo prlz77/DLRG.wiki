@@ -34,8 +34,11 @@ Here we will post the list of papers discussed during each session.
 ### [Session 9. 27 nov 2016](https://github.com/prlz77/DDG/wiki/27_nov_2016)
 * [CliqueCNN: Deep Unsupervised Exemplar Learning](https://arxiv.org/abs/1608.08792) [ @edgarriba ]
 
-### [Session 10. 13 dec 2016](https://github.com/prlz77/DDG/wiki/13_dec_2016)
+### [Session 10. 15 dec 2016](https://github.com/prlz77/DDG/wiki/15_dec_2016)
 * [Feature Pyramid Networks for Object Detection](https://arxiv.org/pdf/1612.03144v1.pdf) [ @prlz77 ]
+
+### [Session 11. 16 dec 2016](https://github.com/prlz77/DDG/wiki/16_dec_2016)
+* [Tracking the World State with Recurrent Entity Networks](https://openreview.net/pdf?id=rJTKKKqeg) [ @prlz77 ]
 
 
 
