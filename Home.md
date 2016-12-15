@@ -44,3 +44,5 @@ Here we will post the list of papers discussed during each session.
 * [G-RMI Object Detection](http://image-net.org/challenges/talks/2016/GRMI-COCO-slidedeck.pdf) [ @priba ]
 * [Conditional Random Fields as Recurrend Neural Networks](http://www.robots.ox.ac.uk/~szheng/papers/CRFasRNN.pdf)
 
+## Especial de nadal?
+[Towards biologically plausible deep learning](http://www.iro.umontreal.ca/~bengioy/talks/Brains+Bits-NIPS2016Workshop.pptx.pdf)
