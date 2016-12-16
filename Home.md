@@ -4,7 +4,7 @@ Here we will post the list of papers discussed during each session.
 ## Future Sessions
 
 ### [Session 12. 21 dec 2016](https://github.com/prlz77/DDG/wiki/21_dec_2016)
-* [Finding Tiny Faces](https://www.cs.cmu.edu/~peiyunh/tiny/) [  ]
+* [Finding Tiny Faces](https://www.cs.cmu.edu/~peiyunh/tiny/) [ @priba ]
 
 ### [Session 11. 19 dec 2016](https://github.com/prlz77/DDG/wiki/19_dec_2016)
 * [Tracking the World State with Recurrent Entity Networks](https://openreview.net/pdf?id=rJTKKKqeg) [ @prlz77 ]
