@@ -2,13 +2,18 @@
 Here we will post the list of papers discussed during each session.
 
 ## Future Sessions
+
+### [Session 12. 19 dec 2016](https://github.com/prlz77/DDG/wiki/19_dec_2016)
+* [Finding Tiny Faces](https://www.cs.cmu.edu/~peiyunh/tiny/) [  ]
+
 ### [Session 11. 16 dec 2016](https://github.com/prlz77/DDG/wiki/16_dec_2016)
 * [Tracking the World State with Recurrent Entity Networks](https://openreview.net/pdf?id=rJTKKKqeg) [ @prlz77 ]
+
+## Past Sessions
 
 ### [Session 10. 15 dec 2016](https://github.com/prlz77/DDG/wiki/15_dec_2016)
 * [Feature Pyramid Networks for Object Detection](https://arxiv.org/pdf/1612.03144v1.pdf) [ @prlz77 ]
 
-## Past Sessions
 ### [Session 9. 27 nov 2016](https://github.com/prlz77/DDG/wiki/27_nov_2016)
 * [CliqueCNN: Deep Unsupervised Exemplar Learning](https://arxiv.org/abs/1608.08792) [ @edgarriba ]
 
@@ -43,6 +48,7 @@ Here we will post the list of papers discussed during each session.
 ## Possible Papers
 * [G-RMI Object Detection](http://image-net.org/challenges/talks/2016/GRMI-COCO-slidedeck.pdf) [ @priba ]
 * [Conditional Random Fields as Recurrend Neural Networks](http://www.robots.ox.ac.uk/~szheng/papers/CRFasRNN.pdf)
+
 
 ## Especial de nadal?
 [Towards biologically plausible deep learning](http://www.iro.umontreal.ca/~bengioy/talks/Brains+Bits-NIPS2016Workshop.pptx.pdf)
