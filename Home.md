@@ -2,6 +2,8 @@
 Here we will post the list of papers discussed during each session.
 
 ## Future Sessions
+### [Session 14. 9 gen 2017](https://github.com/prlz77/DDG/wiki/9_gen_2017)
+[Equilibrium Propagation: Bridging the Gap Between Energy-Based Models and Backpropagation](Equilibrium Propagation: Bridging the Gap Between Energy-Based Models and Backpropagation)
 
 ### [Session 12. 21 dec 2016](https://github.com/prlz77/DDG/wiki/21_dec_2016)
 * [Finding Tiny Faces](https://www.cs.cmu.edu/~peiyunh/tiny/) [ @priba ]
