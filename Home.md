@@ -2,7 +2,8 @@
 Here we will post the list of papers discussed during each session.
 
 ## Proposals
-[Harmonic Networks: Deep Translation and Rotation Equivariance](https://arxiv.org/abs/1602.05179)
+[Harmonic Networks: Deep Translation and Rotation Equivariance](https://arxiv.org/abs/1612.04642)
+[Dilated Convolutions](https://arxiv.org/abs/1511.07122)
 
 ## Future Sessions
 
