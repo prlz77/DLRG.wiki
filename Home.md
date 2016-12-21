@@ -2,22 +2,28 @@
 Here we will post the list of papers discussed during each session.
 
 ## Proposals
-[Harmonic Networks: Deep Translation and Rotation Equivariance](https://arxiv.org/abs/1612.04642)
-
-[Dilated Convolutions](https://arxiv.org/abs/1511.07122)
 
 ## Future Sessions
 
-### [Session 14. 9 gen 2017](https://github.com/prlz77/DDG/wiki/9_gen_2017)
-[Equilibrium Propagation: Bridging the Gap Between Energy-Based Models and Backpropagation](https://arxiv.org/abs/1602.05179)
+### [Session 15. 17 gen 2017](https://github.com/prlz77/DDG/wiki/17_gen_2017)
+[Harmonic Networks: Deep Translation and Rotation Equivariance](https://arxiv.org/abs/1612.04642) [ @edgarriba ]
+
+### [Session 15. 12 gen 2017](https://github.com/prlz77/DDG/wiki/12_gen_2017)
+[Equilibrium Propagation: Bridging the Gap Between Energy-Based Models and Backpropagation](https://arxiv.org/abs/1602.05179) [ @prlz77 && @priba]
+
+### [Session 14. 10 gen 2017](https://github.com/prlz77/DDG/wiki/10_gen_2017)
+[Dilated Convolutions](https://arxiv.org/abs/1511.07122) [ @gitabcworld ]
+
+### [Session 13. 12 dec 2016](https://github.com/prlz77/DDG/wiki/12_dec_2016)
+[Stacked Generative Adversarial Networks](https://arxiv.org/pdf/1612.04357v1.pdf) [ @priba ]
+
+## Past Sessions
 
 ### [Session 12. 21 dec 2016](https://github.com/prlz77/DDG/wiki/21_dec_2016)
 * [Finding Tiny Faces](https://www.cs.cmu.edu/~peiyunh/tiny/) [ @priba ]
 
 ### [Session 11. 19 dec 2016](https://github.com/prlz77/DDG/wiki/19_dec_2016)
 * [Tracking the World State with Recurrent Entity Networks](https://openreview.net/pdf?id=rJTKKKqeg) [ @prlz77 ]
-
-## Past Sessions
 
 ### [Session 10. 15 dec 2016](https://github.com/prlz77/DDG/wiki/15_dec_2016)
 * [Feature Pyramid Networks for Object Detection](https://arxiv.org/pdf/1612.03144v1.pdf) [ @prlz77 ]
