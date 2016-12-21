@@ -1,7 +1,11 @@
 # Deep Discussion Group
 Here we will post the list of papers discussed during each session.
 
+## Proposals
+[Harmonic Networks: Deep Translation and Rotation Equivariance](https://arxiv.org/abs/1602.05179)
+
 ## Future Sessions
+
 ### [Session 14. 9 gen 2017](https://github.com/prlz77/DDG/wiki/9_gen_2017)
 [Equilibrium Propagation: Bridging the Gap Between Energy-Based Models and Backpropagation](https://arxiv.org/abs/1602.05179)
 
