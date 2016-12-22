@@ -2,6 +2,7 @@
 Here we will post the list of papers discussed during each session.
 
 ## Proposals
+https://arxiv.org/pdf/1611.05431v1.pdf
 
 ## Future Sessions
 
