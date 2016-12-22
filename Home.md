@@ -14,7 +14,7 @@ Here we will post the list of papers discussed during each session.
 ### [Session 14. 10 gen 2017](https://github.com/prlz77/DDG/wiki/10_gen_2017)
 [Dilated Convolutions](https://arxiv.org/abs/1511.07122) [ @gitabcworld ]
 
-### [Session 13. 22 dec 2016](https://github.com/prlz77/DDG/wiki/12_dec_2016)
+### [Session 13. 22 dec 2016](https://github.com/prlz77/DDG/wiki/22_dec_2016)
 [Stacked Generative Adversarial Networks](https://arxiv.org/pdf/1612.03242v1.pdf) [ @priba ]
 
 ## Past Sessions
