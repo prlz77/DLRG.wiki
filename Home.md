@@ -6,6 +6,8 @@ https://arxiv.org/pdf/1611.05431v1.pdf
 
 https://arxiv.org/abs/1612.08083
 
+[YOLO9000: Better, Faster, Stronger](https://arxiv.org/abs/1612.08242)
+
 [Steerable CNNs](https://arxiv.org/pdf/1612.08498v1.pdf)
 
 ## Future Sessions
