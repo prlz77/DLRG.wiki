@@ -6,6 +6,8 @@ https://arxiv.org/pdf/1611.05431v1.pdf
 
 https://arxiv.org/abs/1612.08083
 
+[Steerable CNNs](https://arxiv.org/pdf/1612.08498v1.pdf)
+
 ## Future Sessions
 
 ### [Session 15. 17 gen 2017](https://github.com/prlz77/DDG/wiki/17_gen_2017)
