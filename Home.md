@@ -21,10 +21,11 @@ https://arxiv.org/abs/1612.08083
 ### [Session 14. 10 gen 2017](https://github.com/prlz77/DDG/wiki/10_gen_2017)
 [Dilated Convolutions](https://arxiv.org/abs/1511.07122) [ @gitabcworld ]
 
-### [Session 13. 22 dec 2016](https://github.com/prlz77/DDG/wiki/22_dec_2016)
-[Stacked Generative Adversarial Networks](https://arxiv.org/pdf/1612.03242v1.pdf) [ @priba ]
-
 ## Past Sessions
+
+### [Session 13. 22 dec 2016](https://github.com/prlz77/DDG/wiki/22_dec_2016)
+* [StackGAN: Text to Photo-realistic Image Synthesis with Stacked Generative Adversarial Networks](https://arxiv.org/pdf/1612.03242v1.pdf) [ @priba ]
+* [Stacked Generative Adversarial Networks](https://arxiv.org/pdf/1612.04357v1.pdf) [ @prlz77 ]
 
 ### [Session 12. 21 dec 2016](https://github.com/prlz77/DDG/wiki/21_dec_2016)
 * [Finding Tiny Faces](https://www.cs.cmu.edu/~peiyunh/tiny/) [ @priba ]
