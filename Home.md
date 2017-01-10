@@ -2,7 +2,8 @@
 Here we will post the list of papers discussed during each session.
 
 ## [Walk of shame](https://www.youtube.com/watch?v=gkgA3-8z9wo)
-* [@edgarriba] 22nd december
+
+- [x] [@edgarriba] 22nd december
 
 ## Proposals
 https://arxiv.org/pdf/1611.05431v1.pdf
