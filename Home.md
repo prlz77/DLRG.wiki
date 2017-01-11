@@ -22,10 +22,10 @@ https://arxiv.org/abs/1612.08083
 ### [Session 15. 12 gen 2017](https://github.com/prlz77/DDG/wiki/12_gen_2017)
 [Equilibrium Propagation: Bridging the Gap Between Energy-Based Models and Backpropagation](https://arxiv.org/abs/1602.05179) [ @prlz77 && @priba]
 
-### [Session 14. 10 gen 2017](https://github.com/prlz77/DDG/wiki/10_gen_2017)
-[Dilated Convolutions](https://arxiv.org/abs/1511.07122) [ @gitabcworld ]
-
 ## Past Sessions
+
+### [Session 14. 10 gen 2017](https://github.com/prlz77/DDG/wiki/10_gen_2017)
+* [Dilated Convolutions](https://arxiv.org/abs/1511.07122) [ @gitabcworld ]
 
 ### [Session 13. 22 dec 2016](https://github.com/prlz77/DDG/wiki/22_dec_2016)
 * [StackGAN: Text to Photo-realistic Image Synthesis with Stacked Generative Adversarial Networks](https://arxiv.org/pdf/1612.03242v1.pdf) [ @priba ]
