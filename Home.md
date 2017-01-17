@@ -14,13 +14,14 @@ https://arxiv.org/abs/1612.08083
 
 [Steerable CNNs](https://arxiv.org/pdf/1612.08498v1.pdf)
 
+[Equilibrium Propagation: Bridging the Gap Between Energy-Based Models and Backpropagation](https://arxiv.org/abs/1602.05179)
+
+[The More You Know: Using Knowledge Graphs for Image Classification](https://arxiv.org/pdf/1612.04844v1.pdf)
+
 ## Future Sessions
 
-### [Session 15. 17 gen 2017](https://github.com/prlz77/DDG/wiki/17_gen_2017)
+### [Session 15. 18 gen 2017](https://github.com/prlz77/DDG/wiki/17_gen_2017)
 [Harmonic Networks: Deep Translation and Rotation Equivariance](https://arxiv.org/abs/1612.04642) [ @edgarriba ]
-
-### [Session 15. 12 gen 2017](https://github.com/prlz77/DDG/wiki/12_gen_2017)
-[Equilibrium Propagation: Bridging the Gap Between Energy-Based Models and Backpropagation](https://arxiv.org/abs/1602.05179) [ @prlz77 && @priba]
 
 ## Past Sessions
 
