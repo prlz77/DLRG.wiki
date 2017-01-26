@@ -6,6 +6,9 @@ Here we will post the list of papers discussed during each session.
 - [x] [@edgarriba] 22nd december
 
 ## Proposals
+
+http://jmlr.org/proceedings/papers/v28/sutskever13.pdf
+
 https://arxiv.org/pdf/1611.05431v1.pdf
 
 https://arxiv.org/abs/1612.08083
