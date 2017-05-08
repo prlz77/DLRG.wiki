@@ -23,6 +23,10 @@ https://arxiv.org/abs/1612.08083
 
 ## Future Sessions
 
+### [Session 17. 12 May 2017](https://github.com/prlz77/DLRG/wiki/12_may_2017)
+* [End-to-end representation learning for Correlation Filter based tracking](https://arxiv.org/pdf/1704.06036.pdf) [ @gitabcworld ]
+
+
 ### [Session 16. 10 May 2017](https://github.com/prlz77/DLRG/wiki/10_may_2017)
 * [Learning to learn by gradient descent by gradient descent](https://arxiv.org/abs/1606.04474) [ @prlz77 ]
 
