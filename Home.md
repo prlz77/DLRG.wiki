@@ -26,9 +26,6 @@ https://arxiv.org/abs/1612.08083
 ### [Session 16. 10 May 2017](https://github.com/prlz77/DLRG/wiki/10_may_2017)
 * [Learning to learn by gradient descent by gradient descent](https://arxiv.org/abs/1606.04474) [ @prlz77 ]
 
-### [Session 15. 18 gen 2017](https://github.com/prlz77/DLRG/wiki/17_gen_2017)
-* [Harmonic Networks: Deep Translation and Rotation Equivariance](https://arxiv.org/abs/1612.04642) [ @edgarriba ]
-
 ## Past Sessions
 
 ### [Session 14. 10 gen 2017](https://github.com/prlz77/DLRG/wiki/10_gen_2017)
