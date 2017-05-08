@@ -77,7 +77,7 @@ https://arxiv.org/abs/1612.08083
 
 ## Possible Papers
 * [G-RMI Object Detection](http://image-net.org/challenges/talks/2016/GRMI-COCO-slidedeck.pdf) [ @priba ]
-* [Conditional Random Fields as Recurrend Neural Networks](http://www.robots.ox.ac.uk/~szheng/papers/CRFasRNN.pdf)
+* [Conditional Random Fields as Recurrent Neural Networks](http://www.robots.ox.ac.uk/~szheng/papers/CRFasRNN.pdf)
 
 
 ## Especial de nadal?
