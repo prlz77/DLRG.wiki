@@ -23,55 +23,58 @@ https://arxiv.org/abs/1612.08083
 
 ## Future Sessions
 
-### [Session 15. 18 gen 2017](https://github.com/prlz77/DDG/wiki/17_gen_2017)
+### [Session 16. 10 May 2017](https://github.com/prlz77/DLRG/wiki/10_may_2017)
+[Learning to learn by gradient descent by gradient descent](https://arxiv.org/abs/1606.04474) [ @prlz77 ]
+
+### [Session 15. 18 gen 2017](https://github.com/prlz77/DLRG/wiki/17_gen_2017)
 [Harmonic Networks: Deep Translation and Rotation Equivariance](https://arxiv.org/abs/1612.04642) [ @edgarriba ]
 
 ## Past Sessions
 
-### [Session 14. 10 gen 2017](https://github.com/prlz77/DDG/wiki/10_gen_2017)
+### [Session 14. 10 gen 2017](https://github.com/prlz77/DLRG/wiki/10_gen_2017)
 * [Dilated Convolutions](https://arxiv.org/abs/1511.07122) [ @gitabcworld ]
 
-### [Session 13. 22 dec 2016](https://github.com/prlz77/DDG/wiki/22_dec_2016)
+### [Session 13. 22 dec 2016](https://github.com/prlz77/DLRG/wiki/22_dec_2016)
 * [StackGAN: Text to Photo-realistic Image Synthesis with Stacked Generative Adversarial Networks](https://arxiv.org/pdf/1612.03242v1.pdf) [ @priba ]
 * [Stacked Generative Adversarial Networks](https://arxiv.org/pdf/1612.04357v1.pdf) [ @prlz77 ]
 
-### [Session 12. 21 dec 2016](https://github.com/prlz77/DDG/wiki/21_dec_2016)
+### [Session 12. 21 dec 2016](https://github.com/prlz77/DLRG/wiki/21_dec_2016)
 * [Finding Tiny Faces](https://www.cs.cmu.edu/~peiyunh/tiny/) [ @priba ]
 
-### [Session 11. 19 dec 2016](https://github.com/prlz77/DDG/wiki/19_dec_2016)
+### [Session 11. 19 dec 2016](https://github.com/prlz77/DLRG/wiki/19_dec_2016)
 * [Tracking the World State with Recurrent Entity Networks](https://openreview.net/pdf?id=rJTKKKqeg) [ @prlz77 ]
 
-### [Session 10. 15 dec 2016](https://github.com/prlz77/DDG/wiki/15_dec_2016)
+### [Session 10. 15 dec 2016](https://github.com/prlz77/DLRG/wiki/15_dec_2016)
 * [Feature Pyramid Networks for Object Detection](https://arxiv.org/pdf/1612.03144v1.pdf) [ @prlz77 ]
 
-### [Session 9. 27 nov 2016](https://github.com/prlz77/DDG/wiki/27_nov_2016)
+### [Session 9. 27 nov 2016](https://github.com/prlz77/DLRG/wiki/27_nov_2016)
 * [CliqueCNN: Deep Unsupervised Exemplar Learning](https://arxiv.org/abs/1608.08792) [ @edgarriba ]
 
-### [Session 8. 25 nov 2016](https://github.com/prlz77/DDG/wiki/25_nov_2016)
+### [Session 8. 25 nov 2016](https://github.com/prlz77/DLRG/wiki/25_nov_2016)
 * [UNSUPERVISED REPRESENTATION LEARNING WITH DEEP CONVOLUTIONAL GENERATIVE ADVERSARIAL NETWORKS](https://arxiv.org/pdf/1511.06434v2.pdf) [ @prlz77 ]
 
-### [Session 7. 9 nov 2016](https://github.com/prlz77/DDG/wiki/09_nov_2016)
+### [Session 7. 9 nov 2016](https://github.com/prlz77/DLRG/wiki/09_nov_2016)
 * [Paying More Attention to Attention: Improving the Performance of Convolutional Neural Networks via Attention Transfer](http://104.155.136.4:3000/pdf?id=Sks9_ajex) [ @edgarriba ]
 
-### [Session 6. 7 nov 2016](https://github.com/prlz77/DDG/wiki/07_nov_2016)
+### [Session 6. 7 nov 2016](https://github.com/prlz77/DLRG/wiki/07_nov_2016)
 * [Semantic Image Segmentation with Deep Convolutional Nets and Fully conected CRFs](https://arxiv.org/pdf/1412.7062v4.pdf) [ @gitabcworld ]
 
-### [Session 5. 3 nov 2016](https://github.com/prlz77/DDG/wiki/03_nov_2016)
+### [Session 5. 3 nov 2016](https://github.com/prlz77/DLRG/wiki/03_nov_2016)
 * [Convolutional Neural Networks on Graphs with Fast Localized Spectral Filtering](https://arxiv.org/pdf/1606.09375v1.pdf) [@priba]
 * [Fully Convolutional Networks for Semantic Segmentation](https://arxiv.org/abs/1605.06211) [@edgarriba]
 
-### [Session 4. 28 oct 2016](https://github.com/prlz77/DDG/wiki/28_oct_2016)
+### [Session 4. 28 oct 2016](https://github.com/prlz77/DLRG/wiki/28_oct_2016)
 * [Fully Convolutional Networks for Semantic Segmentation](https://arxiv.org/abs/1605.06211) [@edgarriba]
 
-### [Session 3. 24 oct 2016](https://github.com/prlz77/DDG/wiki/24_oct_2016)
+### [Session 3. 24 oct 2016](https://github.com/prlz77/DLRG/wiki/24_oct_2016)
 * [R-FCN](https://arxiv.org/abs/1605.06409) [@prlz77]
 
-### [Session 2. 19 oct 2016](https://github.com/prlz77/DDG/wiki/19_oct_2016)
+### [Session 2. 19 oct 2016](https://github.com/prlz77/DLRG/wiki/19_oct_2016)
 * FAIR team (pos 6 detection, pos 4 segmentation) [A MultiPath Network for Object Detection](https://arxiv.org/abs/1604.02135) [ @gitabcworld ]
 * Slides ECCV MSRA [Slides ECCV MSRA](http://image-net.org/challenges/talks/2016/ta-fcn_coco.pdf) [ @prlz77 ]
 * Keypoints ECCV [Multi-Person Pose Estimation with Part Affinity Field](http://image-net.org/challenges/talks/2016/Multi-person%20pose%20estimation-CMU.pdf) [ @priba ]
 
-### [Session 1. 17 oct 2016](https://github.com/prlz77/DDG/wiki/17_oct_2016)
+### [Session 1. 17 oct 2016](https://github.com/prlz77/DLRG/wiki/17_oct_2016)
 [MSCOCO 2016 Results](http://image-net.org/challenges/ilsvrc+coco2016), [Leaderboard](http://mscoco.org/dataset/#detections-leaderboard)
 * Base of most solutions [Faster R-CNN: Towards Real-Time Object Detection with Region Proposal Networks](https://arxiv.org/abs/1506.01497) [ @edgarriba ]
 
