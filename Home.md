@@ -12,18 +12,13 @@ Here we will post the list of papers discussed during each session.
 * [Equilibrium Propagation: Bridging the Gap Between Energy-Based Models and Backpropagation](https://arxiv.org/abs/1602.05179)
 
 ### Architectures
-
-https://arxiv.org/pdf/1611.05431v1.pdf
-
-https://arxiv.org/abs/1612.08083
-
-[YOLO9000: Better, Faster, Stronger](https://arxiv.org/abs/1612.08242)
-
-[Steerable CNNs](https://arxiv.org/pdf/1612.08498v1.pdf)
+* https://arxiv.org/pdf/1611.05431v1.pdf
+* https://arxiv.org/abs/1612.08083
+* [YOLO9000: Better, Faster, Stronger](https://arxiv.org/abs/1612.08242)
+* [Steerable CNNs](https://arxiv.org/pdf/1612.08498v1.pdf)
 
 ### Low-shot
-
-[The More You Know: Using Knowledge Graphs for Image Classification](https://arxiv.org/pdf/1612.04844v1.pdf)
+* [The More You Know: Using Knowledge Graphs for Image Classification](https://arxiv.org/pdf/1612.04844v1.pdf)
 
 ## Future Sessions
 
