@@ -6,8 +6,12 @@ Here we will post the list of papers discussed during each session.
 - [x] [@edgarriba] 22nd december
 
 ## Proposals
+### Optimization
+* [Learning to learn without gradient descent by gradient descent](https://arxiv.org/pdf/1611.03824.pdf)
+* http://jmlr.org/proceedings/papers/v28/sutskever13.pdf
+* [Equilibrium Propagation: Bridging the Gap Between Energy-Based Models and Backpropagation](https://arxiv.org/abs/1602.05179)
 
-http://jmlr.org/proceedings/papers/v28/sutskever13.pdf
+### Architectures
 
 https://arxiv.org/pdf/1611.05431v1.pdf
 
@@ -17,7 +21,7 @@ https://arxiv.org/abs/1612.08083
 
 [Steerable CNNs](https://arxiv.org/pdf/1612.08498v1.pdf)
 
-[Equilibrium Propagation: Bridging the Gap Between Energy-Based Models and Backpropagation](https://arxiv.org/abs/1602.05179)
+### Low-shot
 
 [The More You Know: Using Knowledge Graphs for Image Classification](https://arxiv.org/pdf/1612.04844v1.pdf)
 
