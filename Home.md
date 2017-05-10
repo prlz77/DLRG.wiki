@@ -8,6 +8,7 @@ Here we will post the list of papers discussed during each session.
 ## Proposals
 ### Optimization
 * [Learning to learn without gradient descent by gradient descent](https://arxiv.org/pdf/1611.03824.pdf)
+* [Towards biologically plausible deep learning](http://www.iro.umontreal.ca/~bengioy/talks/Brains+Bits-NIPS2016Workshop.pptx.pdf)
 * http://jmlr.org/proceedings/papers/v28/sutskever13.pdf
 * [Equilibrium Propagation: Bridging the Gap Between Energy-Based Models and Backpropagation](https://arxiv.org/abs/1602.05179)
 
@@ -82,7 +83,3 @@ Here we will post the list of papers discussed during each session.
 ## Possible Papers
 * [G-RMI Object Detection](http://image-net.org/challenges/talks/2016/GRMI-COCO-slidedeck.pdf) [ @priba ]
 * [Conditional Random Fields as Recurrent Neural Networks](http://www.robots.ox.ac.uk/~szheng/papers/CRFasRNN.pdf)
-
-
-## Especial de nadal?
-[Towards biologically plausible deep learning](http://www.iro.umontreal.ca/~bengioy/talks/Brains+Bits-NIPS2016Workshop.pptx.pdf)
