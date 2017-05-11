@@ -23,9 +23,9 @@ Here we will post the list of papers discussed during each session.
 
 ## Future Sessions
 
-### [Session 17. 12 May 2017](https://github.com/prlz77/DLRG/wiki/12_may_2017)
+### [Session 17. 15 May 2017](https://github.com/prlz77/DLRG/wiki/12_may_2017)
 * [End-to-end representation learning for Correlation Filter based tracking](https://arxiv.org/pdf/1704.06036.pdf) [ @gitabcworld ]
-
+* [Learned Optimizers that Scale and Generalize](2nd round)(https://arxiv.org/pdf/1703.04813.pdf)[ @prlz77 ]
 
 ### [Session 16. 11 May 2017](https://github.com/prlz77/DLRG/wiki/10_may_2017)
 * [Learning to learn by gradient descent by gradient descent](https://arxiv.org/abs/1606.04474) [ @prlz77 ]
