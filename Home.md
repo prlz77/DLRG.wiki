@@ -15,7 +15,6 @@ Here we will post the list of papers discussed during each session.
 ### Architectures
 * https://arxiv.org/pdf/1611.05431v1.pdf
 * https://arxiv.org/abs/1612.08083
-* [YOLO9000: Better, Faster, Stronger](https://arxiv.org/abs/1612.08242)
 * [Steerable CNNs](https://arxiv.org/pdf/1612.08498v1.pdf)
 
 ### Low-shot
@@ -25,6 +24,8 @@ Here we will post the list of papers discussed during each session.
 
 ### [Session 18. 08 June 2017](https://github.com/prlz77/DLRG/wiki/25_may_2017)
 * [Neural Message Passing for Quantum Chemistry](https://arxiv.org/abs/1704.01212) [ @priba ]
+* [YOLO9000: Better, Faster, Stronger](https://arxiv.org/pdf/1612.08242.pdf) [ @gitabcworld ]
+* [You Only Look Once: Unified, Real-Time Object Detection](https://arxiv.org/pdf/1506.02640.pdf) [ @gitabcworld ]
 
 ## Past Sessions
 
