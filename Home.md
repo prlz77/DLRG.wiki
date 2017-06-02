@@ -23,7 +23,7 @@ Here we will post the list of papers discussed during each session.
 
 ## Future Sessions
 
-### [Session 18. 02 June 2017](https://github.com/prlz77/DLRG/wiki/25_may_2017)
+### [Session 18. 08 June 2017](https://github.com/prlz77/DLRG/wiki/25_may_2017)
 * [Neural Message Passing for Quantum Chemistry](https://arxiv.org/abs/1704.01212) [ @priba ]
 
 ## Past Sessions
@@ -80,7 +80,7 @@ Here we will post the list of papers discussed during each session.
 * Keypoints ECCV [Multi-Person Pose Estimation with Part Affinity Field](http://image-net.org/challenges/talks/2016/Multi-person%20pose%20estimation-CMU.pdf) [ @priba ]
 
 ### [Session 1. 17 oct 2016](https://github.com/prlz77/DLRG/wiki/17_oct_2016)
-[MSCOCO 2016 Results](http://image-net.org/challenges/ilsvrc+coco2016), [Leaderboard](http://mscoco.org/dataset/#detections-leaderboard)
+[MSCOCO 2016 Results](http://image-net.org/challenges/ilsvrcf+coco2016), [Leaderboard](http://mscoco.org/dataset/#detections-leaderboard)
 * Base of most solutions [Faster R-CNN: Towards Real-Time Object Detection with Region Proposal Networks](https://arxiv.org/abs/1506.01497) [ @edgarriba ]
 
 ## Possible Papers
