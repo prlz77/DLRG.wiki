@@ -23,9 +23,10 @@ Here we will post the list of papers discussed during each session.
 
 ## Future Sessions
 
-### [Session 18. 25 May 2017](https://github.com/prlz77/DLRG/wiki/25_may_2017)
+### [Session 18. 02 June 2017](https://github.com/prlz77/DLRG/wiki/25_may_2017)
 * [Neural Message Passing for Quantum Chemistry](https://arxiv.org/abs/1704.01212) [ @priba ]
 
+## Past Sessions
 
 ### [Session 17. 23 May 2017](https://github.com/prlz77/DLRG/wiki/23_may_2017)
 * [End-to-end representation learning for Correlation Filter based tracking](https://arxiv.org/pdf/1704.06036.pdf) [ @gitabcworld ]
@@ -34,8 +35,6 @@ Here we will post the list of papers discussed during each session.
 ### [Session 16. 11 May 2017](https://github.com/prlz77/DLRG/wiki/10_may_2017)
 * [Learning to learn by gradient descent by gradient descent](https://arxiv.org/abs/1606.04474) [ @prlz77 ]
 * [Learned Optimizers that Scale and Generalize](https://arxiv.org/pdf/1703.04813.pdf)[ @prlz77 ]
-
-## Past Sessions
 
 ### [Session 14. 10 gen 2017](https://github.com/prlz77/DLRG/wiki/10_gen_2017)
 * [Dilated Convolutions](https://arxiv.org/abs/1511.07122) [ @gitabcworld ]
