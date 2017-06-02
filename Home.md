@@ -21,8 +21,10 @@ Here we will post the list of papers discussed during each session.
 * [The More You Know: Using Knowledge Graphs for Image Classification](https://arxiv.org/pdf/1612.04844v1.pdf)
 
 ## Future Sessions
+### [Session 19, 09 June 2017](https://github.com/prlz77/DLRG/wiki/09_june_2017)
+* [DiracNets](https://github.com/szagoruyko/diracnets) [ @prlz77 ]
 
-### [Session 18. 08 June 2017](https://github.com/prlz77/DLRG/wiki/25_may_2017)
+### [Session 18. 08 June 2017](https://github.com/prlz77/DLRG/wiki/08_june_2017)
 * [Neural Message Passing for Quantum Chemistry](https://arxiv.org/abs/1704.01212) [ @priba ]
 * [YOLO9000: Better, Faster, Stronger](https://arxiv.org/pdf/1612.08242.pdf) [ @gitabcworld ]
 * [You Only Look Once: Unified, Real-Time Object Detection](https://arxiv.org/pdf/1506.02640.pdf) [ @gitabcworld ]
