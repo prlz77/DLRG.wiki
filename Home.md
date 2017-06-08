@@ -13,9 +13,10 @@ Here we will post the list of papers discussed during each session.
 * [Equilibrium Propagation: Bridging the Gap Between Energy-Based Models and Backpropagation](https://arxiv.org/abs/1602.05179)
 
 ### Architectures
-* https://arxiv.org/pdf/1611.05431v1.pdf
-* https://arxiv.org/abs/1612.08083
+* [Aggregated Residual Transformations for Deep Neural Networks](https://arxiv.org/pdf/1611.05431v1.pdf)
+* [Language Modeling with Gated Convolutional Networks](https://arxiv.org/abs/1612.08083)
 * [Steerable CNNs](https://arxiv.org/pdf/1612.08498v1.pdf)
+* [Structural-RNN: Deep Learning on Spatio-Temporal Graphs](https://arxiv.org/abs/1511.05298)
 
 ### Low-shot
 * [The More You Know: Using Knowledge Graphs for Image Classification](https://arxiv.org/pdf/1612.04844v1.pdf)
@@ -24,12 +25,12 @@ Here we will post the list of papers discussed during each session.
 ### [Session 19, 09 June 2017](https://github.com/prlz77/DLRG/wiki/09_june_2017)
 * [DiracNets](https://github.com/szagoruyko/diracnets) [ @prlz77 ]
 
+## Past Sessions
+
 ### [Session 18. 08 June 2017](https://github.com/prlz77/DLRG/wiki/08_june_2017)
 * [Neural Message Passing for Quantum Chemistry](https://arxiv.org/abs/1704.01212) [ @priba ]
 * [YOLO9000: Better, Faster, Stronger](https://arxiv.org/pdf/1612.08242.pdf) [ @gitabcworld ]
 * [You Only Look Once: Unified, Real-Time Object Detection](https://arxiv.org/pdf/1506.02640.pdf) [ @gitabcworld ]
-
-## Past Sessions
 
 ### [Session 17. 23 May 2017](https://github.com/prlz77/DLRG/wiki/23_may_2017)
 * [End-to-end representation learning for Correlation Filter based tracking](https://arxiv.org/pdf/1704.06036.pdf) [ @gitabcworld ]
@@ -85,7 +86,3 @@ Here we will post the list of papers discussed during each session.
 ### [Session 1. 17 oct 2016](https://github.com/prlz77/DLRG/wiki/17_oct_2016)
 [MSCOCO 2016 Results](http://image-net.org/challenges/ilsvrcf+coco2016), [Leaderboard](http://mscoco.org/dataset/#detections-leaderboard)
 * Base of most solutions [Faster R-CNN: Towards Real-Time Object Detection with Region Proposal Networks](https://arxiv.org/abs/1506.01497) [ @edgarriba ]
-
-## Possible Papers
-* [G-RMI Object Detection](http://image-net.org/challenges/talks/2016/GRMI-COCO-slidedeck.pdf) [ @priba ]
-* [Conditional Random Fields as Recurrent Neural Networks](http://www.robots.ox.ac.uk/~szheng/papers/CRFasRNN.pdf)
