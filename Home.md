@@ -7,25 +7,27 @@ Here we will post the list of papers discussed during each session.
 
 ## Proposals
 ### Optimization
-* [Learning to learn without gradient descent by gradient descent](https://arxiv.org/pdf/1611.03824.pdf)
 * [Towards biologically plausible deep learning](http://www.iro.umontreal.ca/~bengioy/talks/Brains+Bits-NIPS2016Workshop.pptx.pdf)
-* http://jmlr.org/proceedings/papers/v28/sutskever13.pdf
+* [On the importance of initialization and momentum in deep learning](http://jmlr.org/proceedings/papers/v28/sutskever13.pdf)
 * [Equilibrium Propagation: Bridging the Gap Between Energy-Based Models and Backpropagation](https://arxiv.org/abs/1602.05179)
 
 ### Architectures
 * [Aggregated Residual Transformations for Deep Neural Networks](https://arxiv.org/pdf/1611.05431v1.pdf)
 * [Language Modeling with Gated Convolutional Networks](https://arxiv.org/abs/1612.08083)
 * [Steerable CNNs](https://arxiv.org/pdf/1612.08498v1.pdf)
-* [Structural-RNN: Deep Learning on Spatio-Temporal Graphs](https://arxiv.org/abs/1511.05298)
 
 ### Low-shot
 * [The More You Know: Using Knowledge Graphs for Image Classification](https://arxiv.org/pdf/1612.04844v1.pdf)
 
 ## Future Sessions
-### [Session 19, 09 June 2017](https://github.com/prlz77/DLRG/wiki/09_june_2017)
-* [DiracNets](https://github.com/szagoruyko/diracnets) [ @prlz77 ]
+### [Session 21, 19 June 2017](https://github.com/prlz77/DLRG/wiki/19_june_2017)
+* [Structural-RNN: Deep Learning on Spatio-Temporal Graphs](https://arxiv.org/abs/1511.05298)
+### [Session 20, 15 June 2017](https://github.com/prlz77/DLRG/wiki/15_june_2017)
+* [Learning to learn without gradient descent by gradient descent](https://arxiv.org/pdf/1611.03824.pdf)
 
 ## Past Sessions
+### [Session 19, 09 June 2017](https://github.com/prlz77/DLRG/wiki/09_june_2017)
+* [DiracNets](https://github.com/szagoruyko/diracnets) [ @prlz77 ]
 
 ### [Session 18. 08 June 2017](https://github.com/prlz77/DLRG/wiki/08_june_2017)
 * [Neural Message Passing for Quantum Chemistry](https://arxiv.org/abs/1704.01212) [ @priba ]
