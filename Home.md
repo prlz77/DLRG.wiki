@@ -16,6 +16,9 @@ Here we will post the list of papers discussed during each session.
 * [Language Modeling with Gated Convolutional Networks](https://arxiv.org/abs/1612.08083)
 * [Steerable CNNs](https://arxiv.org/pdf/1612.08498v1.pdf)
 
+### Recurrent & Attention
+* [Attention is all you need](https://arxiv.org/pdf/1706.03762.pdf)
+
 ### Low-shot
 * [The More You Know: Using Knowledge Graphs for Image Classification](https://arxiv.org/pdf/1612.04844v1.pdf)
 
