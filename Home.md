@@ -24,7 +24,7 @@ Here we will post the list of papers discussed during each session.
 
 ## Future Sessions
 ### [Session 22, 23 June 2017](https://github.com/prlz77/DLRG/wiki/23_june_2017)
-* [Deep TEN: Texture Encoding Network](https://arxiv.org/pdf/1612.02844.pdf) [ @gitabcworld ]
+* [Deep TEN: Texture Encoding Network](https://arxiv.org/pdf/1612.02844.pdf) [ @gitabcworld ] [CVPR2017]
 ### [Session 21, 19 June 2017](https://github.com/prlz77/DLRG/wiki/19_june_2017)
 * [Structural-RNN: Deep Learning on Spatio-Temporal Graphs](https://arxiv.org/abs/1511.05298)
 ### [Session 20, 15 June 2017](https://github.com/prlz77/DLRG/wiki/15_june_2017)
